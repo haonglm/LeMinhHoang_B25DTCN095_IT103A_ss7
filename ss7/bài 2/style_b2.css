@@ -1,0 +1,21 @@
+.service-card {
+    width: 300px;
+    border: 3px solid #1eff29;
+    border-radius: 10px;
+    text-align: center;
+    padding: 10px;
+    margin: 30px auto; 
+
+}
+
+.service-card h2 {
+    margin-bottom: 10px;
+    font-size: 24px;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.service-card p {
+    color: #333;
+    font-size: 14px;
+    font-family: Arial, Helvetica, sans-serif;
+}

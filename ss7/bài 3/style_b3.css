@@ -1,0 +1,44 @@
+
+.doctor-card {
+    width: 400px; 
+    color: #333;
+    border: 1px solid #eee;
+    padding-bottom: 20px;
+}
+
+.title {
+    color: #ff6600; 
+    font-weight: bold;
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+}
+
+.doctor-image img {
+    width: 100%;
+    display: block;
+}
+
+.doctor-info {
+    padding: 15px 5px;
+}
+
+.doctor-name {
+    margin: 10px 0 5px 0;
+    font-size: 1.8rem;
+    font-weight: bold;
+}
+
+.specialty {
+    color: #00ff00;
+    margin: 0 0 15px 0;
+    font-size: 1.3rem;
+    font-weight: 600;
+}
+
+.description {
+    color: #555;
+    font-size: 1rem;
+    text-align: justify;
+}
